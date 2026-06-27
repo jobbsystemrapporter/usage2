@@ -1,0 +1,6 @@
+{
+  "name": "AI Usage Watch",
+  "description": "Premium developer tool to monitor AI api usage, tokens, limits, and costs across providers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
